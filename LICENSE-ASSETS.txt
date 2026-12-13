@@ -1,0 +1,24 @@
+Tutti creative work
+Copyright (c) 2026 DataRelic
+
+To the extent DataRelic holds rights in them, Tutti's original artwork,
+instrument designs, icons, scenery, animation, choreography, screenshots,
+program notes, listening captions and creative contributions to the cue
+sheet are licensed under Creative Commons Attribution 4.0 International.
+This includes creative material embedded in source files.
+
+https://creativecommons.org/licenses/by/4.0/
+The full terms are in CC-BY-4.0.txt.
+
+Suggested credit
+Tutti by DataRelic, https://tutti.datarelic.dev/ (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Identify the material you used, indicate any changes and keep applicable
+third-party credits. This license does not imply endorsement.
+
+Public-domain material remains public domain. The composition, score,
+orchestral recording, fonts and third-party software retain their own
+terms. See PROVENANCE.md and public/notices.txt for sources and credits.
+The original software and technical documentation are covered by the
+MIT license in LICENSE.

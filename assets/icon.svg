@@ -1,4 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#dc2626"/>
-  <text x="32" y="32" dy="0.35em" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="32" font-weight="600" fill="#ffffff">T</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <title>Tutti</title>
+  <rect width="64" height="64" rx="14" fill="#073653"/>
+  <g stroke="#ffda87" stroke-width="3.3" stroke-linecap="round">
+    <path d="M32 52C13 42 21 24 11 22M32 52c19-10 11-28 21-30M32 50C24 39 29 24 22 17M32 50c8-11 3-26 10-33"/>
+    <path d="M32 48V25"/>
+  </g>
+  <path d="M32 7q.5 8 7 9-6.5 1-7 9-.5-8-7-9 6.5-1 7-9Z" fill="#ffda87"/>
 </svg>

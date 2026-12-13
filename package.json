@@ -1,0 +1,40 @@
+{
+  "name": "tutti",
+  "version": "1.0.0",
+  "private": true,
+  "description": "An orchestral film of Edvard Grieg’s Morning Mood.",
+  "homepage": "https://tutti.datarelic.dev/",
+  "repository": "github:DataRelic/tutti",
+  "license": "MIT",
+  "type": "module",
+  "packageManager": "pnpm@11.1.2",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "pnpm typecheck && vite build",
+    "preview": "vite preview",
+    "portable": "node tools/portable.ts",
+    "plates": "node tools/bake.ts",
+    "test": "node --test tests/*.test.ts",
+    "test:e2e": "pnpm build && pnpm portable && playwright test",
+    "lint": "biome check .",
+    "format": "biome check --write ."
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^5.3.1",
+    "@fontsource-variable/fraunces": "^5.3.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@biomejs/biome": "^2.6.10",
+    "@playwright/test": "1.66.0",
+    "@types/node": "^26.6.12",
+    "@types/three": "^0.187.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  }
+}
